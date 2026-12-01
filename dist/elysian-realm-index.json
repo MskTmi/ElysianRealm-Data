@@ -1,6 +1,6 @@
 {
     "schema_version": 1,
-    "generated_at": "2026-11-01T15:33:06.970Z",
+    "generated_at": "2026-12-01T13:58:15.857Z",
     "resources": {
         "Anchora": {
             "image": "data/Anchora.jpg",
@@ -28,7 +28,7 @@
         },
         "Coralie": {
             "image": "data/Coralie.jpg",
-            "last_updated": "2026-11-01T22:51:54+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "CoralieDragon_AstralRing": {
             "image": "data/CoralieDragon_AstralRing.jpg",
@@ -104,7 +104,7 @@
         },
         "Finally": {
             "image": "data/Finally.jpg",
-            "last_updated": "2026-08-24T15:01:49+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "First_Branch": {
             "image": "data/First_Branch.jpg",
@@ -132,7 +132,7 @@
         },
         "Helia_AstralRing": {
             "image": "data/Helia_AstralRing.jpg",
-            "last_updated": "2026-09-29T22:52:04+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "Helia": {
             "image": "data/Helia.jpg",
@@ -156,7 +156,7 @@
         },
         "Human_AstralRing": {
             "image": "data/Human_AstralRing.jpg",
-            "last_updated": "2026-11-01T22:51:54+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "Human_Branch": {
             "image": "data/Human_Branch.jpg",
@@ -228,7 +228,7 @@
         },
         "Oven": {
             "image": "data/Oven.jpg",
-            "last_updated": "2026-11-01T22:51:54+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "Palatinus": {
             "image": "data/Palatinus.jpg",
@@ -240,7 +240,7 @@
         },
         "Panacea_AstralRing": {
             "image": "data/Panacea_AstralRing.jpg",
-            "last_updated": "2026-11-01T22:51:54+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "Panacea_MMB": {
             "image": "data/Panacea_MMB.jpg",
@@ -296,7 +296,7 @@
         },
         "Rita_MissEspionage_AstralRing": {
             "image": "data/Rita_MissEspionage_AstralRing.jpg",
-            "last_updated": "2026-11-01T22:51:54+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "Rita_MissEspionage": {
             "image": "data/Rita_MissEspionage.jpg",
@@ -308,7 +308,7 @@
         },
         "Rosemary": {
             "image": "data/Rosemary.jpg",
-            "last_updated": "2026-08-24T15:01:49+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "Senadina": {
             "image": "data/Senadina.jpg",
@@ -416,7 +416,7 @@
         },
         "TheresaLuna_AstralRing": {
             "image": "data/TheresaLuna_AstralRing.jpg",
-            "last_updated": "2026-11-01T22:51:54+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "TheresaLuna_Attack": {
             "image": "data/TheresaLuna_Attack.jpg",
@@ -484,15 +484,15 @@
         },
         "Vicissitude": {
             "image": "data/Vicissitude.jpg",
-            "last_updated": "2026-11-01T22:51:54+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "Vita_AstralRing": {
             "image": "data/Vita_AstralRing.jpg",
-            "last_updated": "2026-08-24T15:01:49+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "Vita": {
             "image": "data/Vita.jpg",
-            "last_updated": "2026-11-01T22:51:54+08:00"
+            "last_updated": "2026-12-01T09:53:51Z"
         },
         "Void_Skill": {
             "image": "data/Void_Skill.jpg",
@@ -1882,8 +1882,8 @@
             "Finally_Branch"
         ],
         "终焉乐土": [
-            "Finally_Branch",
-            "Finally"
+            "Finally",
+            "Finally_Branch"
         ],
         "终焉乐土2": [
             "Finally_Branch"
